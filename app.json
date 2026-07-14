@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "KampusMarket",
+    "slug": "kampusmarket",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kampusmarket",
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kampusmarket.app"
+    },
+
+    "android": {
+      "package": "com.kampusmarket.app"
+    },
+
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+
+    "plugins": [
+      "expo-router"
+    ],
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
